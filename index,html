@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <!-- Hỗ trợ tiếng Việt có dấu -->
+    <meta charset="UTF-8">
+
+    <!-- Tương thích điện thoại và máy tính -->
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Phạm Khánh Đăng | Mickey</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0a192f;
+            color: #ffffff;
+
+            /* Font hỗ trợ tiếng Việt */
+            font-family: Arial, "Segoe UI", Tahoma, sans-serif;
+
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        header {
+            padding: 100px 20px;
+        }
+
+        h1 {
+            color: #64ffda;
+            font-size: 42px;
+        }
+
+        h2 {
+            color: #ffffff;
+        }
+
+        p {
+            color: #ccd6f6;
+            font-size: 18px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background-color: #64ffda;
+            color: #0a192f;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background-color: #52d6b6;
+        }
+
+        footer {
+            padding: 20px;
+            color: #8892b0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Xin chào! Tôi là Phạm Khánh Đăng</h1>
+
+        <h2>Biệt danh: Mickey</h2>
+
+        <p>Kỹ sư Hỗ trợ Kỹ thuật</p>
+
+        <p>
+            Tôi yêu thích công nghệ thông tin,
+            hệ điều hành Linux, Windows
+            và lĩnh vực An ninh mạng.
+        </p>
+
+        <a href="#gioi-thieu" class="button">
+            Tìm hiểu về tôi
+        </a>
+    </header>
+
+    <section id="gioi-thieu">
+        <h2>Giới thiệu bản thân</h2>
+
+        <p>
+            Chào mừng bạn đến với website cá nhân của tôi!
+            Đây là nơi tôi chia sẻ kiến thức,
+            kinh nghiệm và những dự án công nghệ.
+        </p>
+    </section>
+
+    <footer>
+        © 2026 Phạm Khánh Đăng (Mickey).
+        Bảo lưu mọi quyền.
+    </footer>
+
+</body>
+</html>
