@@ -73,7 +73,6 @@ nav {
     color: var(--cyan);
     flex-shrink: 0;
 }
-
 .logo span { color: white; }
 
 .menu {
@@ -82,13 +81,7 @@ nav {
     gap: 24px;
     margin-left: auto;
 }
-
-.menu a {
-    color: var(--muted);
-    font-size: 14px;
-    transition: .3s;
-}
-
+.menu a { color: var(--muted); font-size: 14px; transition: .3s; }
 .menu a:hover { color: var(--cyan); }
 
 /* ===== LANGUAGE TOGGLE ===== */
@@ -113,7 +106,6 @@ nav {
     box-shadow: 0 0 14px rgba(66, 232, 223, .35);
     transition: transform .35s cubic-bezier(.4, 0, .2, 1);
 }
-
 .lang-switch[data-lang="en"] .lang-slider { transform: translateX(100%); }
 
 .lang-btn {
@@ -132,21 +124,12 @@ nav {
     transition: color .3s;
     -webkit-tap-highlight-color: transparent;
 }
-
 .lang-btn:hover { color: var(--text); }
 .lang-btn.active { color: #07111f; }
-
-.lang-btn:focus-visible {
-    outline: 2px solid var(--cyan);
-    outline-offset: 2px;
-}
+.lang-btn:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 
 /* ===== LAYOUT ===== */
-.container {
-    max-width: 1200px;
-    margin: auto;
-    padding: 0 25px;
-}
+.container { max-width: 1200px; margin: auto; padding: 0 25px; }
 
 .hero {
     min-height: 88vh;
@@ -185,7 +168,6 @@ nav {
     font-weight: 400;
     min-height: 80px;
 }
-
 .hero h2::after {
     content: "|";
     color: var(--cyan);
@@ -193,18 +175,9 @@ nav {
     animation: blink 1s step-end infinite;
 }
 
-.hero p {
-    color: var(--muted);
-    max-width: 570px;
-    font-size: 16px;
-}
+.hero p { color: var(--muted); max-width: 570px; font-size: 16px; }
 
-.buttons {
-    display: flex;
-    gap: 15px;
-    margin-top: 32px;
-    flex-wrap: wrap;
-}
+.buttons { display: flex; gap: 15px; margin-top: 32px; flex-wrap: wrap; }
 
 .btn {
     display: inline-block;
@@ -213,14 +186,8 @@ nav {
     font-weight: 600;
     transition: .3s;
 }
-
 .btn-primary { background: var(--cyan); color: #07111f; }
-
-.btn-secondary {
-    border: 1px solid var(--border);
-    background: rgba(255,255,255,.04);
-}
-
+.btn-secondary { border: 1px solid var(--border); background: rgba(255,255,255,.04); }
 .btn:hover { transform: translateY(-3px); }
 
 /* ===== TERMINAL ===== */
@@ -248,11 +215,7 @@ nav {
 .yellow { background: #febc2e; }
 .green { background: #28c840; }
 
-.terminal-title {
-    margin-left: auto;
-    color: var(--muted);
-    font: 12px Consolas, monospace;
-}
+.terminal-title { margin-left: auto; color: var(--muted); font: 12px Consolas, monospace; }
 
 .terminal-body {
     padding: 26px;
@@ -278,28 +241,11 @@ nav {
 /* ===== SECTIONS ===== */
 section { padding: 90px 0; scroll-margin-top: 75px; }
 
-.section-label {
-    color: var(--cyan);
-    font: 13px Consolas, monospace;
-    letter-spacing: 2px;
-}
+.section-label { color: var(--cyan); font: 13px Consolas, monospace; letter-spacing: 2px; }
+.section-title { font-size: clamp(28px, 4vw, 40px); margin: 12px 0 18px; }
+.section-desc { color: var(--muted); max-width: 720px; margin-bottom: 35px; }
 
-.section-title {
-    font-size: clamp(28px, 4vw, 40px);
-    margin: 12px 0 18px;
-}
-
-.section-desc {
-    color: var(--muted);
-    max-width: 720px;
-    margin-bottom: 35px;
-}
-
-.grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 
 .card {
     background: var(--card);
@@ -308,19 +254,16 @@ section { padding: 90px 0; scroll-margin-top: 75px; }
     padding: 28px;
     transition: .3s;
 }
-
 .card:hover {
     transform: translateY(-7px);
     border-color: rgba(66,232,223,.55);
     box-shadow: 0 15px 40px rgba(0,0,0,.2);
 }
-
 .card-icon { font-size: 30px; color: var(--cyan); margin-bottom: 15px; }
 .card h3 { margin: 8px 0 12px; }
 .card p { color: var(--muted); font-size: 14px; }
 
 .tags { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 20px; }
-
 .tag {
     color: var(--cyan);
     background: rgba(66,232,223,.08);
@@ -330,13 +273,7 @@ section { padding: 90px 0; scroll-margin-top: 75px; }
     font-size: 12px;
 }
 
-.about-layout {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 35px;
-    align-items: center;
-}
-
+.about-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 35px; align-items: center; }
 .about-text { color: var(--muted); }
 
 .info-box {
@@ -345,7 +282,6 @@ section { padding: 90px 0; scroll-margin-top: 75px; }
     border-radius: 15px;
     padding: 28px;
 }
-
 .info-row {
     display: flex;
     justify-content: space-between;
@@ -353,17 +289,11 @@ section { padding: 90px 0; scroll-margin-top: 75px; }
     padding: 13px 0;
     border-bottom: 1px solid var(--border);
 }
-
 .info-row:last-child { border: 0; }
 .info-row span:first-child { color: var(--muted); flex-shrink: 0; }
 .info-row span:last-child { text-align: right; }
 
-.timeline {
-    border-left: 2px solid var(--cyan);
-    padding-left: 30px;
-    margin-left: 10px;
-}
-
+.timeline { border-left: 2px solid var(--cyan); padding-left: 30px; margin-left: 10px; }
 .timeline-item {
     position: relative;
     margin-bottom: 25px;
@@ -372,7 +302,6 @@ section { padding: 90px 0; scroll-margin-top: 75px; }
     border-radius: 12px;
     padding: 25px;
 }
-
 .timeline-item:before {
     content: "";
     position: absolute;
@@ -384,9 +313,7 @@ section { padding: 90px 0; scroll-margin-top: 75px; }
     background: var(--cyan);
     box-shadow: 0 0 15px var(--cyan);
 }
-
 .timeline-item h3 { margin: 0 0 4px; }
-
 .timeline-date { color: var(--cyan); font: 13px Consolas, monospace; }
 .timeline-item p { color: var(--muted); }
 
@@ -397,7 +324,6 @@ section { padding: 90px 0; scroll-margin-top: 75px; }
     border: 1px solid var(--border);
     border-radius: 20px;
 }
-
 .contact-box p { color: var(--muted); }
 .contact-box .buttons { justify-content: center; }
 
@@ -410,19 +336,13 @@ footer {
 }
 
 /* ===== REVEAL ===== */
-.reveal {
-    opacity: 0;
-    transform: translateY(25px);
-    transition: opacity .7s ease, transform .7s ease;
-}
-
+.reveal { opacity: 0; transform: translateY(25px); transition: opacity .7s ease, transform .7s ease; }
 .reveal.visible { opacity: 1; transform: translateY(0); }
 
 @keyframes float {
     0%,100% { transform: translateY(0) rotateY(-5deg); }
     50% { transform: translateY(-12px) rotateY(-5deg); }
 }
-
 @keyframes blink { 50% { opacity: 0; } }
 
 /* ===== AI CHATBOT ===== */
@@ -443,7 +363,6 @@ footer {
 }
 .chat-toggle:hover { transform: scale(1.08); }
 .chat-toggle:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
-
 .chat-toggle::after {
     content: "";
     position: absolute;
@@ -459,9 +378,9 @@ footer {
     right: 22px;
     bottom: 95px;
     z-index: 1000;
-    width: 370px;
+    width: 380px;
     max-width: calc(100vw - 30px);
-    height: 540px;
+    height: 580px;
     max-height: calc(100vh - 130px);
     display: flex;
     flex-direction: column;
@@ -485,18 +404,50 @@ footer {
     background: #16283d;
     border-bottom: 1px solid var(--border);
 }
+
+/* Avatar có ảnh */
 .chat-avatar {
-    width: 36px; height: 36px;
+    position: relative;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    padding: 2px;
     border-radius: 50%;
-    display: grid; place-items: center;
+    display: grid;
+    place-items: center;
     background: linear-gradient(135deg, var(--cyan), var(--blue));
-    color: #07111f; font-weight: 800;
+    color: #07111f;
+    font-weight: 800;
 }
+.chat-avatar img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    background: #07111f;
+}
+.chat-avatar::after {
+    content: "";
+    position: absolute;
+    right: -1px;
+    bottom: -1px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #65f0a4;
+    border: 2px solid #16283d;
+}
+
 .chat-header-info strong { display: block; font-size: 14px; }
 .chat-header-info small { color: #65f0a4; font-size: 12px; }
+
 .chat-header-btn {
-    background: none; border: 0;
-    color: var(--muted); font-size: 18px; line-height: 1;
+    background: none;
+    border: 0;
+    color: var(--muted);
+    font-size: 18px;
+    line-height: 1;
     padding: 4px;
 }
 .chat-header-btn:hover { color: var(--cyan); }
@@ -533,21 +484,19 @@ footer {
     color: #07111f;
     border-bottom-right-radius: 4px;
 }
-.msg.error { border-color: rgba(255, 95, 87, .5); color: #ffb3ae; }
 
 .typing { display: inline-flex; gap: 4px; }
 .typing span {
-    width: 7px; height: 7px; border-radius: 50%;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
     background: var(--cyan);
     animation: chatDot 1.2s infinite;
 }
 .typing span:nth-child(2) { animation-delay: .2s; }
 .typing span:nth-child(3) { animation-delay: .4s; }
 
-.chat-suggest {
-    display: flex; flex-wrap: wrap; gap: 6px;
-    padding: 0 16px 10px;
-}
+.chat-suggest { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 16px 10px; }
 .chat-suggest button {
     background: rgba(66, 232, 223, .08);
     border: 1px solid rgba(66, 232, 223, .25);
@@ -558,11 +507,7 @@ footer {
 }
 .chat-suggest button:hover { background: rgba(66, 232, 223, .18); }
 
-.chat-form {
-    display: flex; gap: 8px;
-    padding: 12px;
-    border-top: 1px solid var(--border);
-}
+.chat-form { display: flex; gap: 8px; padding: 12px 12px 8px; border-top: 1px solid var(--border); }
 .chat-form input {
     flex: 1;
     min-width: 0;
@@ -571,22 +516,84 @@ footer {
     border-radius: 10px;
     padding: 10px 12px;
     color: var(--text);
-    font: inherit; font-size: 14px;
+    font: inherit;
+    font-size: 14px;
     outline: none;
 }
 .chat-form input:focus { border-color: var(--cyan); }
 .chat-form button {
-    border: 0; border-radius: 10px;
+    border: 0;
+    border-radius: 10px;
     padding: 0 16px;
     background: var(--cyan);
-    color: #07111f; font-weight: 700;
+    color: #07111f;
+    font-weight: 700;
 }
 .chat-form button:disabled { opacity: .5; cursor: not-allowed; }
 
-.chat-note {
-    text-align: center;
+/* ===== Dòng chọn AI bên ngoài (gọn, đều, mobile-friendly) ===== */
+.chat-ai-links {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    padding: 4px 12px 8px;
+}
+#chatAiLabel {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    gap: 8px;
     font-size: 11px;
     color: var(--muted);
+    letter-spacing: .5px;
+}
+#chatAiLabel::before,
+#chatAiLabel::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+}
+.chat-ai-links button {
+    --c: var(--cyan);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    height: 30px;
+    padding: 0 6px;
+    background: rgba(255, 255, 255, .04);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text);
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    transition: border-color .2s, background .2s, transform .15s;
+    -webkit-tap-highlight-color: transparent;
+}
+.chat-ai-links button:hover {
+    border-color: var(--c);
+    background: rgba(255, 255, 255, .08);
+}
+.chat-ai-links button:active { transform: scale(.95); }
+.chat-ai-links button:focus-visible { outline: 2px solid var(--c); outline-offset: 2px; }
+.ai-dot {
+    width: 7px;
+    height: 7px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: var(--c);
+    box-shadow: 0 0 6px var(--c);
+}
+
+.chat-note {
+    text-align: center;
+    font-size: 10.5px;
+    line-height: 1.4;
+    color: var(--muted);
+    opacity: .8;
     padding: 0 12px 10px;
 }
 
@@ -607,14 +614,9 @@ footer {
 }
 
 @media(max-width: 760px) {
-    .nav-inner {
-        flex-wrap: wrap;
-        padding: 12px 18px 8px;
-        gap: 8px 12px;
-    }
+    .nav-inner { flex-wrap: wrap; padding: 12px 18px 8px; gap: 8px 12px; }
     .logo { order: 1; font-size: 19px; }
     .lang-switch { order: 2; margin-left: auto; }
-
     .menu {
         order: 3;
         width: 100%;
@@ -637,8 +639,25 @@ footer {
     .info-row { flex-direction: column; gap: 3px; }
     .info-row span:last-child { text-align: left; }
     .terminal-body { padding: 20px; font-size: 12px; }
-    .chat-panel { right: 15px; left: 15px; width: auto; max-width: none; bottom: 88px; height: 70vh; }
+
+    /* Chatbot trên điện thoại */
+    .chat-panel { right: 12px; left: 12px; width: auto; max-width: none; bottom: 84px; height: 75vh; }
     .chat-toggle { right: 15px; bottom: 15px; width: 56px; height: 56px; }
+    .chat-header { padding: 12px 14px; }
+    .chat-messages { padding: 12px; }
+    .msg { font-size: 13.5px; max-width: 88%; }
+    .chat-suggest { padding: 0 12px 8px; }
+    .chat-form { padding: 10px 10px 6px; }
+    .chat-form input { padding: 9px 11px; font-size: 16px; } /* 16px: tránh iPhone tự zoom */
+    .chat-form button { padding: 0 14px; }
+    .chat-ai-links { gap: 5px; padding: 2px 10px 6px; }
+    .chat-ai-links button { height: 28px; font-size: 11px; gap: 4px; padding: 0 4px; }
+    .ai-dot { width: 6px; height: 6px; }
+}
+
+/* Màn hình rất nhỏ: nút AI chia 2 cột */
+@media(max-width: 340px) {
+    .chat-ai-links { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media(prefers-reduced-motion: reduce) {
@@ -800,6 +819,7 @@ footer {
                     <span class="tag">Troubleshooting</span>
                     <span class="tag">Helpdesk</span>
                     <span class="tag">Ticketing</span>
+					
                 </div>
             </div>
 
@@ -813,7 +833,8 @@ footer {
                 <div class="tags">
                     <span class="tag">Bash</span>
                     <span class="tag">systemd</span>
-                    <span class="tag">Ubuntu</span>
+                    <span class="tag">Ubuntu, Kali</span>
+					
                 </div>
             </div>
 
@@ -863,16 +884,14 @@ footer {
             <div class="card">
                 <div class="card-icon">🤖</div>
                 <h3 data-vi="Tự động hóa với AI" data-en="AI-Powered Automation">Tự động hóa với AI</h3>
-                <p data-vi="Viết prompt và ứng dụng công cụ AI để tự động hóa tác vụ lặp lại, tăng tốc xử lý sự cố và tiết kiệm thời gian."
-                   data-en="Writing prompts and leveraging AI tools to automate repetitive tasks, speed up troubleshooting and save time.">
-                    Viết prompt và ứng dụng công cụ AI để tự động hóa tác vụ lặp lại, tăng tốc xử lý sự cố và tiết kiệm thời gian.
+                <p data-vi="Ứng dụng AI để tự động hóa quy trình, tăng tốc khắc phục sự cố và tối ưu hiệu suất làm việc."
+                   data-en="Leverage AI to automate workflows, accelerate troubleshooting, and optimize work efficiency.">
+                    Ứng dụng AI để tự động hóa quy trình, tăng tốc khắc phục sự cố và tối ưu hiệu suất làm việc.
                 </p>
                 <div class="tags">
-                    <span class="tag">Prompt Engineering</span>
-                    <span class="tag">ChatGPT</span>
-                    <span class="tag">Gemini</span>
-                    <span class="tag">Claude</span>
-                    <span class="tag">Copilot</span>
+                    <span class="tag">Prompt </span>
+                    <span class="tag">ChatGPT, Gemini, Claude, Copilot </span>
+                    
                 </div>
             </div>
         </div>
@@ -946,13 +965,15 @@ footer {
                 </p>
                 <div class="tags">
                     <span class="tag">VirtualBox</span>
-                    <span class="tag">Linux</span>
+					<span class="tag">VMware</span>
+					<span class="tag">Virtual Network</span>
+                    <span class="tag">OS</span>
                 </div>
             </div>
 
             <div class="card">
                 <div class="card-icon">📜</div>
-                <h3 data-vi="Script tự động hóa" data-en="Automation Scripts">Script tự động hóa</h3>
+                <h3 data-vi="Script tự động hóa bằng AI" data-en="AI Automation Scripts">Script tự động hóa</h3>
                 <p data-vi="Bộ script giúp kiểm tra tình trạng hệ thống, dọn dẹp log và sao lưu dữ liệu định kỳ."
                    data-en="A set of scripts for system health checks, log cleanup and scheduled backups.">
                     Bộ script giúp kiểm tra tình trạng hệ thống, dọn dẹp log và sao lưu dữ liệu định kỳ.
@@ -960,6 +981,9 @@ footer {
                 <div class="tags">
                     <span class="tag">Bash</span>
                     <span class="tag">Cron</span>
+					<span class="tag">AI Automation</span>
+					<span class="tag">Prompt</span>
+					
                 </div>
             </div>
 
@@ -993,9 +1017,10 @@ footer {
             </p>
 
             <div class="buttons">
-                <a href="mailto:your.email@example.com" class="btn btn-primary" data-vi="Gửi Email" data-en="Send Email">Gửi Email</a>
-                <a href="https://m.me/phamkhanhdang.mickey/" target="_blank" rel="noopener" class="btn btn-secondary">Facebook</a>
-                <a href="https://www.tiktok.com/@mickeypham22" target="_blank" rel="noopener" class="btn btn-secondary">TikTok</a>
+                <a href="mailto:phamkhanhdang.mickey@gmail.com" class="btn btn-primary" data-vi="📧 Gửi Email" data-en="📧 Email Me"> 📧 Gửi Email</a>
+                <a href="https://m.me/phamkhanhdang.mickey/" target="_blank" rel="noopener" class="btn btn-secondary">🌐Facebook</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Ho+Chi+Minh+City+Vietnam" target="_blank" rel="noopener" class="btn btn-secondary" data-vi="📍 Liên hệ trực tiếp" data-en="📍 Google Maps"> 📍 Liên hệ trực tiếp</a>
+				<a href="tel:+84" class="btn btn-secondary" data-vi="📞 Gọi điện" data-en="📞 Call Me"> 📞 Gọi điện</a>
             </div>
         </div>
     </div>
@@ -1015,14 +1040,13 @@ footer {
 
 <div class="chat-panel" id="chatPanel" role="dialog" aria-label="AI Chatbot" aria-hidden="true">
     <div class="chat-header">
-        <<div class="chat-avatar" style="padding:2px; overflow:hidden; flex-shrink:0;">
-			<img src="488915804_687712130631337_3677768539706664622_n.jpg"
-				alt="Mickey AI"
-				style="width:100%; height:100%; border-radius:50%; object-fit:cover; display:block;"
-				onerror="this.parentNode.textContent='M';">
-		</div>
+        <div class="chat-avatar">
+            <img src="488915804_687712130631337_3677768539706664622_n.jpg"
+                 alt="Mickey AI"
+                 onerror="this.parentNode.textContent='M';">
+        </div>
         <div class="chat-header-info">
-            <strong>Mickey Mouse Assistant</strong>
+            <strong>Mickey AI Assistant</strong>
             <small id="chatStatus">● Online</small>
         </div>
         <button class="chat-header-btn" id="chatReset" type="button" aria-label="Reset" title="Reset">⟲</button>
@@ -1033,9 +1057,15 @@ footer {
     <div class="chat-suggest" id="chatSuggest"></div>
 
     <form class="chat-form" id="chatForm" autocomplete="off">
-        <input id="chatInput" type="text" maxlength="500" required aria-label="Message">
+        <input id="chatInput" type="text" maxlength="500" aria-label="Message">
         <button id="chatSend" type="submit" aria-label="Send">➤</button>
     </form>
+
+    <!-- Dòng chọn AI bên ngoài: các nút được tạo tự động từ AI_SITES trong JavaScript -->
+    <div class="chat-ai-links" id="chatAiLinks">
+        <span id="chatAiLabel">Hỏi AI bên ngoài</span>
+    </div>
+
     <div class="chat-note" id="chatNote"></div>
 </div>
 
@@ -1090,11 +1120,8 @@ footer {
         btnVI.setAttribute("aria-pressed", lang === "vi");
         langSwitch.setAttribute("data-lang", lang);
 
-        try {
-            localStorage.setItem(STORAGE_KEY, lang);
-        } catch (e) {
-            console.warn("Cannot save language preference:", e);
-        }
+        try { localStorage.setItem(STORAGE_KEY, lang); }
+        catch (e) { console.warn("Cannot save language preference:", e); }
 
         restartTyping();
     }
@@ -1243,50 +1270,56 @@ footer {
 })();
 </script>
 
-<!-- ===== JAVASCRIPT: AI CHATBOT ===== -->
+<!-- ===== JAVASCRIPT: AI CHATBOT + LINK AI BÊN NGOÀI ===== -->
 <script>
 (function () {
     "use strict";
 
-    /* ===== CẤU HÌNH =====
-       - Để trống API_URL: chatbot chạy chế độ offline (trả lời từ dữ liệu có sẵn).
-       - Điền URL backend (Cloudflare Worker / Node.js): chatbot dùng AI thật.
-       - Backend nhận { messages, lang } và trả về { reply }.
-       - KHÔNG đặt API key ở đây. */
-    const API_URL = ""; // ví dụ: "https://mickey-chatbot.your-subdomain.workers.dev/chat"
-    const MAX_HISTORY = 10;
-    const TIMEOUT_MS = 25000;
     const STORAGE_KEY = "mickey-chat-history";
+
+    /* ===== DANH SÁCH AI BÊN NGOÀI =====
+       - Thêm / bớt / đổi thứ tự tùy ý (nên giữ 4 nút để vừa 1 hàng).
+       - color: màu chấm nhận diện; url(q): link mở tab mới, q là câu hỏi.
+       - Có Custom GPT / Gemini Gem riêng? Thêm 1 dòng, ví dụ:
+         { name: "Mickey GPT", color: "#42e8df", url: function () { return "https://chatgpt.com/g/g-xxxx"; } }, */
+    const AI_SITES = [
+        { name: "ChatGPT",    color: "#10a37f", url: function (q) { return "https://chatgpt.com/?q=" + encodeURIComponent(q); } },
+        { name: "Gemini",     color: "#8e75ff", url: function ()  { return "https://gemini.google.com/app"; } },
+        { name: "Perplexity", color: "#20b8cd", url: function (q) { return "https://www.perplexity.ai/search?q=" + encodeURIComponent(q); } },
+        { name: "Copilot",    color: "#3b82f6", url: function (q) { return "https://copilot.microsoft.com/?q=" + encodeURIComponent(q); } }
+    ];
 
     const i18n = {
         vi: {
-            greeting: "Xin chào! 👋 Tôi là trợ lý AI của Mickey. Bạn muốn tìm hiểu về kỹ năng, kinh nghiệm hay cách liên hệ với Mickey?",
+            greeting: "Xin chào! 👋 Tôi là trợ lý của ĐĂNG. Bạn có thể hỏi về kỹ năng, kinh nghiệm, dự án hoặc cách liên hệ.\n\nMuốn hỏi chủ đề khác? Hãy chọn một AI ở phía dưới nhé!",
             placeholder: "Nhập câu hỏi...",
-            note: "Trợ lý ảo của Mickey Mouse 🤖 tạo bơi Phạm Khánh Đăng. AI có thể trả lời chưa chính xác! ",
-            error: "Xin lỗi, đã có lỗi kết nối. Vui lòng thử lại sau.",
-            timeout: "Phản hồi quá lâu. Vui lòng thử lại.",
+            note: "Trợ lý ảo Mickey Mouse 🤖 tạo bởi Phạm Khánh Đăng. AI có thể trả lời chưa chính xác! Để chọn đồng nghiệp của tôi hãy bấm nút ở mục hỏi AI bên ngoài nhé!",
             open: "Mở trợ lý AI",
-            online: "● Online",
-            offline: "● Dùng thử cơ bản",
-            suggestions: ["Mickey có kỹ năng gì?", "Kinh nghiệm làm việc?", "Dự án cá nhân?", "Làm sao để liên hệ?"]
+            status: "● Online",
+            aiLabel: "Hỏi AI bên ngoài",
+            aiTitle: "Mở {name} trong tab mới",
+            defaultQ: "Xin chào!",
+            suggestions: ["Mickey có kỹ năng gì?", "Kinh nghiệm làm việc?", "Dự án cá nhân?", "Làm sao để liên hệ?"],
+            fallback: "Xin lỗi, tôi chỉ có thông tin về Đăng(Mickey) nên chưa trả lời được câu này. 🙏\n\n👉 Bạn hãy bấm một AI ở phía dưới (ChatGPT, Gemini, Perplexity, Copilot), câu hỏi của bạn sẽ được chuyển sang đó."
         },
         en: {
-            greeting: "Hi there! 👋 I'm Mickey's AI assistant. Want to know about his skills, experience or how to get in touch?",
+            greeting: "Hi there! 👋 I'm Dang's assistant. Ask me about his skills, experience, projects or how to get in touch.\n\nWant to ask about something else? Pick an AI below!",
             placeholder: "Type your question...",
-            note: "AI may make mistakes. Please verify important information.",
-            error: "Sorry, a connection error occurred. Please try again later.",
-            timeout: "The response took too long. Please try again.",
+            note: "Mickey Mouse virtual assistant 🤖 created by Pham Khanh Dang. The AI ​​may occasionally provide inaccurate answers! To select a different assistant, please use the buttons provided in the AI ​​inquiry section on the main screen!",
             open: "Open AI assistant",
-            online: "● Online",
-            offline: "● Basic mode BETA",
-            suggestions: ["What are Mickey's skills?", "Work experience?", "Personal projects?", "How can I contact him?"]
+            status: "● Online",
+            aiLabel: "Ask external AI",
+            aiTitle: "Open {name} in a new tab",
+            defaultQ: "Hello!",
+            suggestions: ["What are Mickey's skills?", "Work experience?", "Personal projects?", "How can I contact him?"],
+            fallback: "Sorry, I only have information about Dang (Mickey), so I can't answer that one. 🙏\n\n👉 Click an AI below (ChatGPT, Gemini, Perplexity, Copilot) and your question will be sent there."
         }
     };
 
-    /* ===== KIẾN THỨC OFFLINE (dùng khi chưa có backend) ===== */
+    /* ===== KIẾN THỨC VỀ MICKEY ===== */
     const KB = [
         {
-            keys: ["xin chào", "chào", "hello", "hi ", "hey", "alo"],
+            keys: ["xin chào", "chào", "hello", " hi ", "hey", "alo"],
             vi: "Chào bạn! 😊 Bạn có thể hỏi tôi về kỹ năng, kinh nghiệm, dự án hoặc cách liên hệ với Mickey.",
             en: "Hello! 😊 You can ask me about Mickey's skills, experience, projects or how to contact him."
         },
@@ -1311,7 +1344,7 @@ footer {
             en: "Mickey's personal projects:\n• Home Lab: virtual machine lab (VirtualBox) for Linux, network services and security testing\n• Automation Scripts: health checks, log cleanup, scheduled backups (Bash, Cron)\n• Bilingual portfolio with an integrated AI chatbot (this very website!)"
         },
         {
-            keys: ["ngôn ngữ", "tiếng", "language", "speak", "nói"],
+            keys: ["ngôn ngữ", "tiếng", "language", "speak"],
             vi: "Mickey sử dụng được Tiếng Việt, Tiếng Anh, Tiếng Mã Lai và Tiếng Hoa.",
             en: "Mickey speaks Vietnamese, English, Malay and Mandarin."
         },
@@ -1331,14 +1364,14 @@ footer {
             en: "On networking, Mickey has experience with TCP/IP, DNS, DHCP, VPN and connectivity testing. He spent 5 years consulting on network infrastructure, devices and PBX systems for businesses."
         },
         {
-            keys: ["bảo mật", "an ninh", "security", "firewall", "hack"],
+            keys: ["bảo mật", "an ninh", "security", "firewall"],
             vi: "Mickey có kiến thức nền tảng về an ninh mạng: hardening hệ thống, firewall, quản lý truy cập (IAM) và các thực hành bảo mật tốt.",
             en: "Mickey has foundational cybersecurity knowledge: system hardening, firewalls, identity & access management (IAM) and security best practices."
         },
         {
-            keys: ["ai", "chatgpt", "gemini", "claude", "copilot", "prompt", "trí tuệ"],
-            vi: "Mickey ứng dụng AI (ChatGPT, Gemini, Claude, Copilot) và Prompt Engineering để tự động hóa tác vụ lặp lại và tăng tốc xử lý sự cố. Chatbot bạn đang dùng cũng là một phần trong hành trình đó!",
-            en: "Mickey uses AI tools (ChatGPT, Gemini, Claude, Copilot) and Prompt Engineering to automate repetitive tasks and speed up troubleshooting. This chatbot is part of that journey too!"
+            keys: [" ai ", "chatgpt", "gemini", "claude", "copilot", "prompt", "trí tuệ"],
+            vi: "Mickey ứng dụng AI (ChatGPT, Gemini, Claude, Copilot) và Prompt Engineering để tự động hóa tác vụ lặp lại và tăng tốc xử lý sự cố. Bạn cũng có thể thử các AI này qua các nút phía dưới!",
+            en: "Mickey uses AI tools (ChatGPT, Gemini, Claude, Copilot) and Prompt Engineering to automate repetitive tasks and speed up troubleshooting. You can try these AIs with the buttons below!"
         },
         {
             keys: ["cảm ơn", "cam on", "thank", "thanks"],
@@ -1347,13 +1380,8 @@ footer {
         }
     ];
 
-    const FALLBACK = {
-        vi: "Xin lỗi, tôi chưa có thông tin về câu hỏi này. 🙏 Bạn có thể hỏi về kỹ năng, kinh nghiệm, dự án, hoặc liên hệ trực tiếp với Mickey qua Facebook: m.me/phamkhanhdang.mickey",
-        en: "Sorry, I don't have information about that yet. 🙏 You can ask about skills, experience, projects, or contact Mickey directly via Facebook: m.me/phamkhanhdang.mickey"
-    };
-
-    function offlineReply(text, lng) {
-        const q = " " + text.toLowerCase() + " ";
+    function localReply(text, lng) {
+        const q = " " + text.toLowerCase().replace(/[?!.,]/g, " ") + " ";
         let best = null;
         let bestScore = 0;
         KB.forEach(function (item) {
@@ -1363,7 +1391,7 @@ footer {
             });
             if (score > bestScore) { bestScore = score; best = item; }
         });
-        return best ? best[lng] : FALLBACK[lng];
+        return best ? best[lng] : i18n[lng].fallback;
     }
 
     /* ===== PHẦN TỬ DOM ===== */
@@ -1378,6 +1406,8 @@ footer {
     const input = document.getElementById("chatInput");
     const sendBtn = document.getElementById("chatSend");
     const noteEl = document.getElementById("chatNote");
+    const aiLinksEl = document.getElementById("chatAiLinks");
+    const aiLabelEl = document.getElementById("chatAiLabel");
 
     let history = [];
     let busy = false;
@@ -1396,9 +1426,9 @@ footer {
     }
 
     /* ===== HIỂN THỊ (dùng textContent để chống XSS) ===== */
-    function addMessage(role, text, isError) {
+    function addMessage(role, text) {
         const div = document.createElement("div");
-        div.className = "msg " + (role === "user" ? "user" : "bot") + (isError ? " error" : "");
+        div.className = "msg " + (role === "user" ? "user" : "bot");
         div.textContent = text;
         messagesEl.appendChild(div);
         messagesEl.scrollTop = messagesEl.scrollHeight;
@@ -1433,38 +1463,56 @@ footer {
         renderSuggestions();
     }
 
+    /* ===== NÚT AI BÊN NGOÀI ===== */
+    function getQuestionForAI() {
+        // Ưu tiên câu đang gõ; nếu trống thì lấy câu hỏi gần nhất của người dùng
+        let q = input.value.trim();
+        if (!q) {
+            for (let i = history.length - 1; i >= 0; i--) {
+                if (history[i].role === "user") { q = history[i].content; break; }
+            }
+        }
+        return q || t("defaultQ");
+    }
+
+    function buildAiButtons() {
+        AI_SITES.forEach(function (site) {
+            const b = document.createElement("button");
+            b.type = "button";
+            b.dataset.name = site.name;
+            if (site.color) b.style.setProperty("--c", site.color);
+
+            const dot = document.createElement("span");
+            dot.className = "ai-dot";
+            b.appendChild(dot);
+            b.appendChild(document.createTextNode(site.name));
+
+            b.addEventListener("click", function () {
+                window.open(site.url(getQuestionForAI()), "_blank", "noopener");
+            });
+            aiLinksEl.appendChild(b);
+        });
+    }
+
+    function updateAiButtonTitles() {
+        aiLabelEl.textContent = t("aiLabel");
+        aiLinksEl.querySelectorAll("button").forEach(function (b) {
+            const title = t("aiTitle").replace("{name}", b.dataset.name);
+            b.title = title;
+            b.setAttribute("aria-label", title);
+        });
+    }
+
     function applyLanguage() {
         input.placeholder = t("placeholder");
         noteEl.textContent = t("note");
-        statusEl.textContent = API_URL ? t("online") : t("offline");
+        statusEl.textContent = t("status");
         toggle.setAttribute("aria-label", t("open"));
+        updateAiButtonTitles();
         renderAll();
     }
 
-    /* ===== LẤY CÂU TRẢ LỜI ===== */
-    async function getReply(text) {
-        if (!API_URL) {
-            await new Promise(function (r) { setTimeout(r, 500 + Math.random() * 500); });
-            return offlineReply(text, lang());
-        }
-
-        const controller = new AbortController();
-        const timer = setTimeout(function () { controller.abort(); }, TIMEOUT_MS);
-        try {
-            const res = await fetch(API_URL, {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({ messages: history.slice(-MAX_HISTORY), lang: lang() }),
-                signal: controller.signal
-            });
-            if (!res.ok) throw new Error("HTTP " + res.status);
-            const data = await res.json();
-            return (data.reply || "").trim() || t("error");
-        } finally {
-            clearTimeout(timer);
-        }
-    }
-
+    /* ===== GỬI TIN NHẮN ===== */
     async function sendMessage(text) {
         text = (text || "").trim().slice(0, 500);
         if (!text || busy) return;
@@ -1478,22 +1526,17 @@ footer {
         addMessage("user", text);
         const typingEl = showTyping();
 
-        try {
-            const reply = await getReply(text);
-            typingEl.remove();
-            history.push({ role: "assistant", content: reply });
-            addMessage("bot", reply);
-            saveHistory();
-        } catch (err) {
-            typingEl.remove();
-            history.pop();
-            addMessage("bot", err.name === "AbortError" ? t("timeout") : t("error"), true);
-            console.error("Chatbot error:", err);
-        } finally {
-            busy = false;
-            sendBtn.disabled = false;
-            input.focus();
-        }
+        await new Promise(function (r) { setTimeout(r, 400 + Math.random() * 400); });
+
+        const reply = localReply(text, lang());
+        typingEl.remove();
+        history.push({ role: "assistant", content: reply });
+        addMessage("bot", reply);
+        saveHistory();
+
+        busy = false;
+        sendBtn.disabled = false;
+        input.focus();
     }
 
     /* ===== ĐÓNG / MỞ ===== */
@@ -1526,6 +1569,7 @@ footer {
     new MutationObserver(applyLanguage)
         .observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
 
+    buildAiButtons();
     loadHistory();
     applyLanguage();
 })();
