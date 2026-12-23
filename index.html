@@ -1015,7 +1015,12 @@ footer {
 
 <div class="chat-panel" id="chatPanel" role="dialog" aria-label="AI Chatbot" aria-hidden="true">
     <div class="chat-header">
-        <div class="chat-avatar"><link rel="apple-touch-icon" href="488915804_687712130631337_3677768539706664622_n.jpg"></div>
+        <<div class="chat-avatar" style="padding:2px; overflow:hidden; flex-shrink:0;">
+			<img src="488915804_687712130631337_3677768539706664622_n.jpg"
+				alt="Mickey AI"
+				style="width:100%; height:100%; border-radius:50%; object-fit:cover; display:block;"
+				onerror="this.parentNode.textContent='M';">
+		</div>
         <div class="chat-header-info">
             <strong>Mickey Mouse Assistant</strong>
             <small id="chatStatus">● Online</small>
@@ -1262,7 +1267,7 @@ footer {
             timeout: "Phản hồi quá lâu. Vui lòng thử lại.",
             open: "Mở trợ lý AI",
             online: "● Online",
-            offline: "● Chế độ cơ bản",
+            offline: "● Dùng thử cơ bản",
             suggestions: ["Mickey có kỹ năng gì?", "Kinh nghiệm làm việc?", "Dự án cá nhân?", "Làm sao để liên hệ?"]
         },
         en: {
@@ -1273,7 +1278,7 @@ footer {
             timeout: "The response took too long. Please try again.",
             open: "Open AI assistant",
             online: "● Online",
-            offline: "● Basic mode",
+            offline: "● Basic mode BETA",
             suggestions: ["What are Mickey's skills?", "Work experience?", "Personal projects?", "How can I contact him?"]
         }
     };
